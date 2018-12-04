@@ -12,4 +12,4 @@
 [[images/dataCollection.png]]
 [[images/function_flow.png]]
 [[images/gc_controller.png]]
-[[images/MLSE.png]]
+[[images/mlse.png]]
