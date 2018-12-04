@@ -3,7 +3,7 @@ _gc controller_(gravity compensation controller) is a Low-Friction Zero-G contro
 - GC Process
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/CUHK-BRME/dvrk_Gravity_Compensation/images/gc_controller.png?token=ASrIosgsM3ntTnLU4pmE2TE1TmaGRCz8ks5cD2qgwA%3D%3D" width="800"  />
+<img src="https://raw.githubusercontent.com/wiki/jhu-dvrk/dvrk-gravity-compensation/images/gc_controller.png" width="800"  />
  </p>
 
 The GC controller load two sets of dynamic parameters, the one with positive direction and one with negative direction. 

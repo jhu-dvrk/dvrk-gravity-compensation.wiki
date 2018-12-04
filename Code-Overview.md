@@ -7,7 +7,7 @@ dvrk\_gravity\_compensation mainly consists of 4 processes:
 
 The figure shows the overview flow of the codes.
 <p align="center">
- <img src="https://raw.githubusercontent.com/wiki/CUHK-BRME/dvrk_Gravity_Compensation/images/function_flow.png?token=ASrIogNFTDAiPv8jD2YLNCU02su6kB8aks5cDzN3wA%3D%3D" width="600"  />
+ <img src="https://raw.githubusercontent.com/wiki/jhu-dvrk/dvrk-gravity-compensation/images/function_flow.png" width="600"  />
  </p>
 
 # Introduction to code blocks
