@@ -86,7 +86,7 @@ MATLAB console:
  
 Set the joint limit when distal link of MTM is around 10cm away from right panel.
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/jhu-dvrk/dvrk-gravity-compensation/images/wizard_6_real.pngD" width="500"  />
+<img src="https://raw.githubusercontent.com/wiki/jhu-dvrk/dvrk-gravity-compensation/images/wizard_6_real.png" width="500"  />
  </p>
 
 Afterwards, it will execute **collision checking**. If you set the limit properly according to the previous instructions, MTM will not hit the environment. But if it unluckily hits the environment by mistakes, push E-button immediately.  
